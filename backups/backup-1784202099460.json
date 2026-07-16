@@ -1,0 +1,410 @@
+{
+  "exportedAt": 1784202094007,
+  "galleries": [
+    {
+      "id": "f825fcd036dd47a7",
+      "nome": "Fotos Adriano",
+      "clients": [
+        {
+          "id": "5e5250f92090ba19",
+          "nome": "Mayara Jeane Mesquita Pessoa",
+          "email": "mayarashmesquita@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "78dfa12c64c5c436",
+          "nome": "Adriano de Paula",
+          "email": "adrianofort3@gmail.com",
+          "selection": {
+            "photoIds": [
+              "e86d2b91a6490729",
+              "06fd22c6e37f1156",
+              "12f74f6b42e392ad",
+              "1ac4014884dc118c",
+              "208417a121ccd82a",
+              "2b464e0594995e7d",
+              "5260c539260dd6a7",
+              "85fc1ecc474df667",
+              "84248942f0f1567f",
+              "86418738246ea0fe",
+              "afeedd63b0ae3b49",
+              "b2359df128ccba8d",
+              "c9f2cf4467e7efb8",
+              "e41e196e026a8221",
+              "f54d47b3da39467e",
+              "ee06283c48b95f33",
+              "f783785e508ee8a3",
+              "e9f3073fdb999be9",
+              "1ef4d07e87fc5842",
+              "32abf69bff1803d1",
+              "463fdf1eaa047fe1",
+              "44eb050e5b4a754c",
+              "776145428f598f71",
+              "d2a8194887976f20",
+              "e24c4b0e7b3d8d2c",
+              "e004e5123386d685",
+              "68e58fba795842db",
+              "6329e75ff282294a",
+              "5626bf677e56c337",
+              "f3d1288144845c44",
+              "f559bdbb9d7b1e3a"
+            ],
+            "comentario": "",
+            "comments": {},
+            "termo": true,
+            "updatedAt": 1782869360839
+          }
+        }
+      ]
+    },
+    {
+      "id": "2513ffb0da15971b",
+      "nome": "Mbc | Cobertura Junho",
+      "clients": [
+        {
+          "id": "0c4e9223c1e27e4c",
+          "nome": "Maria Samara Ferreira Maia",
+          "email": "samaramaya2011@hotmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "317c54cd9ca44733",
+          "nome": "Lucelia Kelly",
+          "email": "lucelia0104@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "87d5a814c3d591c7",
+          "nome": "Rafaella da Mata",
+          "email": "contato@rafaelladamata.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "b6a44ad0678cac30",
+          "nome": "Alana",
+          "email": "alanakarine01@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "be47c0d7a79212ff",
+          "nome": "Beatriz Pinheiro",
+          "email": "beatrizbpdealmeida05@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "c9394576e513cd15",
+          "nome": "Thamires Lima",
+          "email": "tamylima03@hotmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "7da19c50556a6570",
+      "nome": "São João Avpmc",
+      "clients": [
+        {
+          "id": "1d9bef3b85aa79e3",
+          "nome": "Mayara Mesquita",
+          "email": "mayarashmesquita@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "272293edd0020a5d",
+          "nome": "1111",
+          "email": "lucelia0104@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "0736f86b32b1d986",
+      "nome": "Bebeah",
+      "clients": [
+        {
+          "id": "90ebcba7c0e1e6c6",
+          "nome": "Beatriz Pinheiro",
+          "email": "beatrizbpdealmeida05@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "be113159c0b4c72d",
+      "nome": "Priscila Vaz",
+      "clients": []
+    },
+    {
+      "id": "bbb62683878a10fc",
+      "nome": "Bebeah",
+      "clients": [
+        {
+          "id": "02392ae06fae1949",
+          "nome": "Beatriz",
+          "email": "beatrizbpdealmeida05@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "a0dc68bf150ceba3",
+          "nome": "Beatriz Bezerra Pinheiro de Almeida",
+          "email": "beatrizbpdealmeida05@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "2343461beb556223",
+      "nome": "Fotos Beatriz",
+      "clients": [
+        {
+          "id": "2fa936b4d0a851b4",
+          "nome": "Rafaella da Mata",
+          "email": "claudiarafaella.rc@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "7fb936f8b3e8e443",
+          "nome": "Beatriz Bezerra Pinheiro de Almeida",
+          "email": "beatrizbpdealmeida05@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "151d3338b0f7b7e6",
+      "nome": "Confidefe",
+      "clients": []
+    },
+    {
+      "id": "f427bb206cedc676",
+      "nome": "Elenice",
+      "clients": [
+        {
+          "id": "43bc7ad607b32cc9",
+          "nome": "Elenice Gomes dos Santos",
+          "email": "ellengomes845@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "e3d15f706e179753",
+      "nome": "Dayana",
+      "clients": [
+        {
+          "id": "8784dca3bcced013",
+          "nome": "Dayana Rodrigues de Morais",
+          "email": "d-rodrigues-morais@bol.com.br",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "bbf87336bdc76bc2",
+          "nome": "Mayara",
+          "email": "mayarashmesquita@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "64f89e4fc67de856",
+      "nome": "Stúdio Dunas",
+      "clients": [
+        {
+          "id": "0e1a8d5e090b1be7",
+          "nome": "Mayara",
+          "email": "mayarashmesquita@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        },
+        {
+          "id": "43b62e54b374ed33",
+          "nome": "Francisca Jane Mendes Jorge",
+          "email": "janejmendes@gmail.com",
+          "selection": {
+            "photoIds": [
+              "171ebe2126707c79",
+              "d32bbfc99f1c8c0c",
+              "dd0882125f058eb1",
+              "09d5cb59ab06ca11",
+              "fef0715f12e8394c",
+              "1ef1b7c4a7762dd3",
+              "7b8186ca1533ba8e",
+              "a2e4f30daefdf4f6",
+              "0305d16bc1ff0b2e",
+              "34266eb5da0f9e9a",
+              "158dfee248d6d006",
+              "c21bb96d34d223b8",
+              "c7923cd6c854a5ea",
+              "83074320242a6f6d",
+              "7f4eb18b03483ab6",
+              "d265f63a94c9c9fd",
+              "b467e72afbd8b58a",
+              "04bf81ca7402f497",
+              "cfd0519782cf9d22",
+              "d5578358905c395c",
+              "a020b3b90f693d9a",
+              "c9e42ecd29336e51",
+              "9afa11f410e9eb3e",
+              "2a11dbe19fc09642",
+              "c3c647eef3984136",
+              "9b5df75fe1d513b6",
+              "19adb0ac57f34573"
+            ],
+            "comentario": "Vc me bloqueou. Por gentileza, dispinibilize, eu paguei pelas fotos. ",
+            "comments": {},
+            "termo": true,
+            "updatedAt": 1782136825111
+          }
+        },
+        {
+          "id": "77a4475dc012d231",
+          "nome": "Francisca Jane Mend3s Jorge",
+          "email": "janejmendes@gmail.com",
+          "selection": {
+            "photoIds": [
+              "171ebe2126707c79",
+              "debadb3e231791cc",
+              "d32bbfc99f1c8c0c",
+              "631137f063abc11a",
+              "dd0882125f058eb1",
+              "530c34340b390bc3",
+              "09d5cb59ab06ca11",
+              "5f0999949cf91a22",
+              "1ef1b7c4a7762dd3",
+              "8cb3c1d8c8e2d9ac",
+              "7b8186ca1533ba8e",
+              "a2e4f30daefdf4f6",
+              "0305d16bc1ff0b2e",
+              "f7ff652e416eb127",
+              "34266eb5da0f9e9a",
+              "158dfee248d6d006",
+              "c21bb96d34d223b8",
+              "2ef1769a9f5cdff7",
+              "46b03968e25442ec",
+              "29571d75e86e37ce",
+              "ffdced77bab51963",
+              "d5578358905c395c",
+              "c9e42ecd29336e51",
+              "9afa11f410e9eb3e",
+              "c3c647eef3984136",
+              "16c01aa43e611185",
+              "19adb0ac57f34573",
+              "9b5df75fe1d513b6",
+              "4a73e394abb00200",
+              "037eb85de66004ca",
+              "83074320242a6f6d",
+              "d265f63a94c9c9fd",
+              "b467e72afbd8b58a",
+              "04bf81ca7402f497",
+              "0a87e14ec6ef4e1f",
+              "a020b3b90f693d9a"
+            ],
+            "comentario": "",
+            "termo": true,
+            "updatedAt": 1781716104462
+          }
+        },
+        {
+          "id": "e07caac515ad47d9",
+          "nome": "Francisca Jane Mendes Jorge",
+          "email": "janejmendes@gmail.com",
+          "selection": {
+            "photoIds": [],
+            "comentario": "",
+            "comments": {},
+            "termo": false
+          }
+        }
+      ]
+    }
+  ]
+}
